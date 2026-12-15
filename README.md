@@ -5,7 +5,7 @@ ini memancarkan jaringan WiFi sendiri (mode SoftAP). HP yang tersambung
 membuka halaman lokal di **192.168.4.1**: papan pesan keluarga + status
 jaringan.
 
-Video Short: link menyusul setelah upload
+Video Short: https://youtube.com/shorts/jGYnJNBr2Gg
 
 > **Penting dan jujur:** ini jaringan **lokal** saja, **bukan pengganti
 > internet**. Tanpa modem/router atau data seluler, hotspot ini tidak bisa
