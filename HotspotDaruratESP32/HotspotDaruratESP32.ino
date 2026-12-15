@@ -1,4 +1,10 @@
 /*
+ * Video YouTube (Short): https://youtube.com/shorts/jGYnJNBr2Gg
+ * Video tutorial lengkap: https://www.youtube.com/watch?v=oe3oHG_YVDw
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
+/*
  * Hotspot Darurat ESP32 — jaringan WiFi LOKAL tanpa router
  * --------------------------------------------------------
  * Saat WiFi rumah mati, ESP32 ini memancarkan jaringan WiFi sendiri
