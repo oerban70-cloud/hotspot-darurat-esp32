@@ -7,6 +7,8 @@ jaringan.
 
 Video Short: https://youtube.com/shorts/jGYnJNBr2Gg
 
+Video tutorial lengkap: https://www.youtube.com/watch?v=oe3oHG_YVDw
+
 > **Penting dan jujur:** ini jaringan **lokal** saja, **bukan pengganti
 > internet**. Tanpa modem/router atau data seluler, hotspot ini tidak bisa
 > membuka internet. Gunanya: kirim pesan antar-HP di rumah yang sama,
